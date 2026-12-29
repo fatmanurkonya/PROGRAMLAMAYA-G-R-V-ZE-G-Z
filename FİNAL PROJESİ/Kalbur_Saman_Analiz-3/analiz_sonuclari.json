@@ -1,0 +1,317 @@
+{
+  "proje": "Kalbur Saman",
+  "masal_sayisi": 8,
+  "toplam_kelime": 834,
+  "farkli_temiz_kelime": 461,
+  "en_sik_kelimeler": [
+    {
+      "kelime": "keloğlan",
+      "tekrar": 9
+    },
+    {
+      "kelime": "tilki",
+      "tekrar": 7
+    },
+    {
+      "kelime": "vermiş",
+      "tekrar": 6
+    },
+    {
+      "kelime": "örtüyü",
+      "tekrar": 6
+    },
+    {
+      "kelime": "küçük",
+      "tekrar": 5
+    },
+    {
+      "kelime": "taş",
+      "tekrar": 5
+    },
+    {
+      "kelime": "belirmiş",
+      "tekrar": 5
+    },
+    {
+      "kelime": "dev",
+      "tekrar": 5
+    },
+    {
+      "kelime": "kız",
+      "tekrar": 5
+    },
+    {
+      "kelime": "akşam",
+      "tekrar": 5
+    },
+    {
+      "kelime": "karga",
+      "tekrar": 5
+    },
+    {
+      "kelime": "yol",
+      "tekrar": 4
+    },
+    {
+      "kelime": "istemiş",
+      "tekrar": 4
+    },
+    {
+      "kelime": "fakat",
+      "tekrar": 4
+    },
+    {
+      "kelime": "geri",
+      "tekrar": 4
+    }
+  ],
+  "masallar": [
+    {
+      "baslik": "Keloğlan ve Sihirli Taş",
+      "kelime_sayisi": 114,
+      "farkli_kelime_sayisi": 88,
+      "anahtar_kelimeler": [
+        "keloğlan",
+        "dolusu",
+        "dilekte",
+        "komşu",
+        "taş"
+      ]
+    },
+    {
+      "baslik": "Keloğlan ve Dev",
+      "kelime_sayisi": 106,
+      "farkli_kelime_sayisi": 89,
+      "anahtar_kelimeler": [
+        "dev",
+        "keloğlan",
+        "yolu",
+        "köylüler",
+        "yol"
+      ]
+    },
+    {
+      "baslik": "Sabır Taşı",
+      "kelime_sayisi": 111,
+      "farkli_kelime_sayisi": 87,
+      "anahtar_kelimeler": [
+        "kız",
+        "taş",
+        "sözünü",
+        "tohum",
+        "herkes"
+      ]
+    },
+    {
+      "baslik": "Altın Bülbül",
+      "kelime_sayisi": 101,
+      "farkli_kelime_sayisi": 83,
+      "anahtar_kelimeler": [
+        "delikanlı",
+        "bülbül",
+        "padişah",
+        "bahçeyi",
+        "dilediği"
+      ]
+    },
+    {
+      "baslik": "Sihirli Sofra",
+      "kelime_sayisi": 102,
+      "farkli_kelime_sayisi": 83,
+      "anahtar_kelimeler": [
+        "değirmenci",
+        "sofra",
+        "örtüyü",
+        "yer",
+        "adam"
+      ]
+    },
+    {
+      "baslik": "İnatçı Keçi",
+      "kelime_sayisi": 94,
+      "farkli_kelime_sayisi": 73,
+      "anahtar_kelimeler": [
+        "ben",
+        "köprü",
+        "gürül",
+        "keçi",
+        "ikisi"
+      ]
+    },
+    {
+      "baslik": "Kurnaz Tilki",
+      "kelime_sayisi": 102,
+      "farkli_kelime_sayisi": 78,
+      "anahtar_kelimeler": [
+        "tilki",
+        "karga",
+        "peynir",
+        "gagasında",
+        "şarkı"
+      ]
+    },
+    {
+      "baslik": "Açıl Sofram Açıl",
+      "kelime_sayisi": 104,
+      "farkli_kelime_sayisi": 83,
+      "anahtar_kelimeler": [
+        "açıl",
+        "oduncu",
+        "örtüyü",
+        "peri",
+        "hancı"
+      ]
+    }
+  ],
+  "benzerlik_matrisi": [
+    [
+      1.0,
+      0.1849,
+      0.0902,
+      0.0453,
+      0.1011,
+      0.0276,
+      0.0075,
+      0.031
+    ],
+    [
+      0.1849,
+      1.0,
+      0.0104,
+      0.0299,
+      0.0223,
+      0.0344,
+      0.0421,
+      0.0159
+    ],
+    [
+      0.0902,
+      0.0104,
+      1.0,
+      0.0158,
+      0.0497,
+      0.0454,
+      0.0048,
+      0.0404
+    ],
+    [
+      0.0453,
+      0.0299,
+      0.0158,
+      1.0,
+      0.0286,
+      0.0107,
+      0.0495,
+      0.0306
+    ],
+    [
+      0.1011,
+      0.0223,
+      0.0497,
+      0.0286,
+      1.0,
+      0.0249,
+      0.0272,
+      0.121
+    ],
+    [
+      0.0276,
+      0.0344,
+      0.0454,
+      0.0107,
+      0.0249,
+      1.0,
+      0.0234,
+      0.0115
+    ],
+    [
+      0.0075,
+      0.0421,
+      0.0048,
+      0.0495,
+      0.0272,
+      0.0234,
+      1.0,
+      0.0216
+    ],
+    [
+      0.031,
+      0.0159,
+      0.0404,
+      0.0306,
+      0.121,
+      0.0115,
+      0.0216,
+      1.0
+    ]
+  ],
+  "yontem": {
+    "anahtar_kelime": "TF-IDF",
+    "benzerlik": "Kosinüs benzerliği",
+    "kok_bulma": false,
+    "durak_kelimeler": [
+      "acaba",
+      "ama",
+      "aslında",
+      "az",
+      "bazı",
+      "belki",
+      "bir",
+      "biri",
+      "birkaç",
+      "birşey",
+      "biz",
+      "bu",
+      "da",
+      "daha",
+      "de",
+      "defa",
+      "demiş",
+      "diye",
+      "en",
+      "eğer",
+      "gibi",
+      "gün",
+      "hem",
+      "hep",
+      "hepsi",
+      "her",
+      "hiç",
+      "ile",
+      "ise",
+      "için",
+      "kez",
+      "ki",
+      "kim",
+      "mu",
+      "mü",
+      "mı",
+      "nasıl",
+      "ne",
+      "neden",
+      "nerde",
+      "nerede",
+      "nereye",
+      "niye",
+      "niçin",
+      "o",
+      "ona",
+      "onu",
+      "onun",
+      "sanki",
+      "siz",
+      "sonra",
+      "tüm",
+      "varmış",
+      "ve",
+      "veya",
+      "ya",
+      "yani",
+      "yokmuş",
+      "çok",
+      "çünkü",
+      "şey",
+      "şu"
+    ]
+  }
+}
