@@ -150,3 +150,6 @@ okudukları içerikle ilgili yeni bilgiler keşfetmelerini sağlar.
 
 API’den bilgi alınması ve kapak görselinin yüklenmesi için
 internet bağlantısı gereklidir.
+## Final Projesi Video Sunumu
+
+https://youtu.be/RgCod5k-h3o
